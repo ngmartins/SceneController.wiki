@@ -10,7 +10,7 @@
 This command will compile the project. 
 The first time you run this command it will take a while to be completed. Thats normal and happens because maven are downloading the required dependencies.
 
-3. Once the compilation is completed, the folder `\target` has been created inside the Repo directory. Enter in `\target` directory and run: `java -jar gs-rest-service-0.1.0.jar`. 
+3. Once the compilation is completed, the folder `\target` has been created inside the Repo directory. Enter in `\target` and run: `java -jar gs-rest-service-0.1.0.jar`. 
 
 4. The service is now running. Hope you enjoy it!
 
