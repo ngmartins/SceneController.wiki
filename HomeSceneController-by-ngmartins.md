@@ -1,4 +1,3 @@
-# Welcome to the SceneController wiki!
 
 ## To run this project please make sure you have:
 * JDK 8 or above  - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
