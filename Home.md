@@ -1,14 +1,14 @@
 # HomeSceneController by ngmartins
 ## To run this project please make sure you have:
-* JDK 8 or above  - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
+* JDK 8 or above - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
 * Apache Maven 3.5.2 or above - ([you can found it here](https://maven.apache.org/)).
 
-## To run this project please follow this steps:
+## To run this project please follow these steps:
 1. Clone this Repository: `git clone https://github.com/ngmartins/SceneController.git`.
 
 2. Inside the Repo directory run the command: `mvn clean install`.
 This command will compile the project. 
-The first time you run this command it will take a while to be completed. Thats normal and happens because maven are downloading the required dependencies.
+The first time you run this command it will take a while to be completed. That’s normal and happens because maven are downloading the required dependencies.
 
 3. Once the compilation is completed, the folder `\target` has been created inside the Repo directory. Enter in `\target` and run: `java -jar gs-rest-service-0.1.0.jar`. 
 
@@ -16,11 +16,15 @@ The first time you run this command it will take a while to be completed. Thats 
 
 ## How it works?
 The configuration file named `SceneConfig.xml` is placed in `\target\classes\conf`.
-This file is parsed on the server startup. You can replace it ou edit it, but you will need to stop the application and re-run it (see point 3). The `SceneConfig.xml` file's format and structure shoudn't be changed.
+This file is parsed on the server start-up. You can replace it or edit it, but you will need to stop the application and re-run it (see point 3). The `SceneConfig.xml` file's format and structure shouldn’t be changed.
 
-This application exposes an endpoin to recieve Http POSTs. You can use a HTTP tool like Postman, or jurst use your brouser. Example - POST: `http://localhost:8080/scene/:id`.
-Once you ask for a scene that exists in the configuration file, all the scene's actions will be logged into the app terminal.
+This application exposes an endpoint to receive Http POSTs. You can use a HTTP tool like Postman, or just use your browser. Example - POST: `http://localhost:8080/scene/:id`.
+Once you ask for a scene that exists in the `SceneConfig.xml` configuration file, all the scene's actions will executed and logged into the app terminal.
 
-## How can I know if it really yorks?
-Well, my little trick is that this app exposes a second secret endpoint. Every time a device interaction must be executed, the app POST to this endpoint. IF and only IF the POST was susseded, the message "The state of device :devType :devID was changed to :devStatus" is logged.
+## How can I know if it really works?
+Well, my little trick is that this app exposes a second secret endpoint. 
+
 Hint: Try to POST: `http://localhost:8080/service1.local/ligths/22/on`
+
+Every time a device interaction must be executed, the app make a POST to this endpoint. IF and only IF the POST was succeeded, the message with the format "The state of device :devType :devID was changed to :devStatus" is logged.
+
