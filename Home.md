@@ -1,10 +1,10 @@
-
+# HomeSceneController by ngmartins
 ## To run this project please make sure you have:
 * JDK 8 or above  - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
 * Apache Maven 3.5.2 or above - ([you can found it here](https://maven.apache.org/)).
 
 ## To run this project please follow this steps:
-1. Clone this repo
+1. Clone this Repository: `git clone https://github.com/ngmartins/SceneController.git`.
 
 2. Inside the repo directory run the command: `mvn clean install`.
 This command will compile the project. 
