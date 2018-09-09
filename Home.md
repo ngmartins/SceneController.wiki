@@ -6,9 +6,9 @@
 ## To run this project please follow this steps:
 1. Clone this Repository: `git clone https://github.com/ngmartins/SceneController.git`.
 
-2. Inside the repo directory run the command: `mvn clean install`.
+2. Inside the Repo directory run the command: `mvn clean install`.
 This command will compile the project. 
-The first time you run this command it will take a while to be completed. Thats normal and happens because some maven are downloading the required dependencies.
+The first time you run this command it will take a while to be completed. Thats normal and happens because maven are downloading the required dependencies.
 
 3. After a previous step, the folder `target` has been created inside the repo directory. Enter in target directory  and run: `java -jar gs-rest-service-0.1.0.jar`. 
 
