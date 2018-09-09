@@ -8,7 +8,7 @@
 ## To run this project please follow this steps:
 1. Clone this repo
 
-1. Inside the repo directory run the command: `mvn clean intall`. 
+1. Inside the repo directory run the command: `mvn clean install`.\n
 This command will compile the project. The first time you run this command it will take a while to be completed, because some sources need to be downloaded.
 
 1. After a previous step, the folder `target` has been created inside the repo directory. Enter in target directory  and run: `java -jar gs-rest-service-0.1.0.jar` 
