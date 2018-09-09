@@ -12,7 +12,7 @@ The first time you run this command it will take a while to be completed. Thats 
 
 3. Once the compilation is completed, the folder `\target` has been created inside the Repo directory. Enter in `\target` and run: `java -jar gs-rest-service-0.1.0.jar`. 
 
-4. The service is now running. Hope you enjoy it!
+4. The service is running now. Hope you enjoy it!
 
 ## How it works?
 The configuration file named `SceneConfig.xml` is placed in `\target\classes\conf`.
