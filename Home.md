@@ -7,10 +7,21 @@
 ## To run this project please follow this steps:
 1. Clone this repo
 
-1. Inside the repo directory run the command: `mvn clean install`.
+2. Inside the repo directory run the command: `mvn clean install`.
 This command will compile the project. 
 The first time you run this command it will take a while to be completed. Thats normal and happens because some maven are downloading the required dependencies.
 
-1. After a previous step, the folder `target` has been created inside the repo directory. Enter in target directory  and run: `java -jar gs-rest-service-0.1.0.jar`. 
+3. After a previous step, the folder `target` has been created inside the repo directory. Enter in target directory  and run: `java -jar gs-rest-service-0.1.0.jar`. 
 
-1. The service is now running. Hope you enjoy it!
+4. The service is now running. Hope you enjoy it!
+
+## How it works?
+The configuration file named `SceneConfig.xml` is placed in `\target\classes\conf`.
+This file is parsed on the servier startup. You can replace it ou edit it, but you will need to stop the application and re-run it (see point 3).
+
+This application exposes an endpoin to recieve Http POSTs. You can use a HTTP tool like Postman, or jurst use your brouser. Example - POST: `http://localhost:8080/scene/:id`.
+Once you ask for a scene that exists in the configuration file, all the scene's actions will be logged into the app terminal.
+
+## How can I know if it really yorks?
+Well, my little trick is that this app exposes a second secret endpoint. Every time a device interaction must be executed, the app POST to this endpoint. IF and only IF the POST was susseded, the message "The state of device :devType :devID was changed to :devStatus" is logged.
+Hint: Try to POST: `http://localhost:8080/service1.local/ligths/22/on`
