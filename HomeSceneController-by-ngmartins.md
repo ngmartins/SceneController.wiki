@@ -1,7 +1,7 @@
 
 ## To run this project please make sure you have:
 * JDK 8 or above  - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
-* Apache Maven 3.5.2 or above - ([https://maven.apache.org/](https://maven.apache.org/))
+* Apache Maven 3.5.2 or above - ([you can found it here](https://maven.apache.org/))
 
 ## To run this project please follow this steps:
 1. Clone this repo
