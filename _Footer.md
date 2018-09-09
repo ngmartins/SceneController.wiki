@@ -1,1 +1,1 @@
-***                                      nuno.g3@gmail.com
+Please, let me know if this documentation can be improved. My contact is nuno.g3@gmail.com
