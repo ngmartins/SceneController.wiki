@@ -16,7 +16,7 @@ The first time you run this command it will take a while to be completed. That�
 
 ## How it works?
 The configuration file named `SceneConfig.xml` is placed in `\target\classes\conf`.
-This file is parsed on the server start-up. You can replace it or edit it, but you will need to stop the application and re-run it (see point 3). The `SceneConfig.xml` file's format and structure shouldn’t be changed.
+This file is parsed on the server start-up. You can replace it or edit it, but you will need to stop the application and re-run it (see point 3). The `SceneConfig.xml` file's name, format and structure shouldn’t be changed.
 
 This application exposes an endpoint to receive Http POSTs. You can use a HTTP tool like Postman, or just use your browser. Example - POST: `http://localhost:8080/scene/:id`.
 Once you ask for a scene that exists in the `SceneConfig.xml` configuration file, all the scene's actions will executed and logged into the app terminal.
