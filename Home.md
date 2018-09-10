@@ -26,5 +26,5 @@ Well, my little trick is that this app exposes a second secret endpoint.
 
 Hint: Try to POST: `http://localhost:8080/service1.local/ligths/22/on`
 
-Every time a device interaction must be executed, the app make a POST to this endpoint. IF and only IF the POST was succeeded, the message with the format `The state of device :devType :devID was changed to :devStatus` is logged.
+Every time a device interaction must be executed, the app make a POST to this endpoint. IF and only IF the POST was succeeded, the message with the format "`The state of device :devType :devID was changed to :devStatus`" is logged.
 
